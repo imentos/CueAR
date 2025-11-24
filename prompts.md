@@ -1,0 +1,1 @@
+I want to use ARKit ARObjectAnchor to detect the physical cue ball in pool table and apply virtual practice pattern on the real cue ball so that users can practice aiming when they don't have Practice Trainer cue ball. The iphone will stay on the pool table and stay behind the cue ball. 

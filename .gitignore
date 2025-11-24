@@ -1,0 +1,14 @@
+# Xcode
+DerivedData/
+.build/
+*.xcworkspace
+*.xcuserstate
+*.xccheckout
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+# SwiftPM
+.swiftpm/
+# Logs
+*.log
+# General
+.DS_Store
